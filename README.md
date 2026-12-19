@@ -1,68 +1,76 @@
+<!-- mbouhid/mbouhid is a special repository: this README appears on the GitHub profile. -->
 
-<!-- **mbouhid/mbouhid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile. -->
+<h1 align="center">Marcio Bouhid</h1>
+<p align="center"><strong>Data &amp; AI Engineer</strong> · Braga, Portugal</p>
 
-<h2 align="center">Hello, Marcio Bouhid here! </h2>
+<p align="center">
+  <a href="https://mbouhid.github.io/"><img src="https://img.shields.io/badge/Portfolio-mbouhid.github.io-f97316?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/marciobouhid/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:marciobouhid@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
 
-<!-- About me -->
-## Sobre mim
-Você encontra [no meu portfólio](https://mbouhid.github.io/portfolio_projetos/):
-- Uma breve apresentação pessoal
-- As habilidades e ferramentas mais utilizadas.
-- Minhas experiências como profissional de TI. 
- 
+Technical Lead at **Águas e Energia do Porto**, the water and energy utility of Porto, Portugal.
+I build self-hosted generative AI platforms, data pipelines and web applications that move
+business processes out of spreadsheets. 20+ years in IT: from Linux servers and SAP consulting
+to data and AI engineering.
 
-<!-- Portfólio -->
-## Projetos de Machine Learning
+## What I work on
 
+- **Self-hosted generative AI**: a shared model gateway, document search (RAG) with cited
+  sources, and a multi-agent assistant with specialised agents per business area.
+- **Governed data access for AI agents**: read-only MCP servers with a control plane for
+  catalogue, access policies and authorisation.
+- **Data platform**: orchestrated pipelines into an analytics layer and open data publishing.
+- **Internal web apps and platform services**: central authentication, a single access portal,
+  alarms, dashboards and observability.
+- **AI-assisted software engineering**: spec-driven development, supervised agents with human
+  approval, automated tests and dependency auditing.
 
-### [Sistema de Recomendação para Cross-selling de Seguros](https://github.com/mbouhid/recommender_system)
-Objetivo:
-Criar um algoritmo de rankeamento de interesse em seguro veicular para novos clientes, a partir de dados de pesquisa de interesse realizada com clientes antigos. 
+Most of this work is internal, so the code is not public. The [portfolio](https://mbouhid.github.io/)
+has a short description of each project.
 
-Implementado via Google Sheets com Apps Script. (Conclusão: Em andamento)
+## Personal projects
 
-### [Hackday's Project: Credit Limit](https://github.com/mbouhid/hackdays3_credit_limit)
-Objetivo:
-Criar um algoritmo de classificação de clientes para aprovar ou não a solicitação de aumento no limite de crédito. O evento ocorreu em dois dias (final de semana), com um total de 24 equipes participantes.  
+Apps I use every day, self-hosted on a home NAS and installed on my phone as PWAs (private code):
 
-Implementado via Kaggle. (Conclusão: 11/2022)
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| **MBCast** | Audio player that keeps playing with the screen locked: library, queue, chapters, sleep timer, offline | FastAPI · SQLite · React · Docker |
+| **Food Away** | Restaurant guide shared by a group: map, filters, ratings, "near me" and a random pick | FastAPI · React · Leaflet · Docker |
+| **Alfredo** | Kanban task manager with swimlanes, touch gestures, push notifications and a token API for AI assistants | SvelteKit · SQLite · Web Push |
+| **Mapa do Porto** | Hexagon map of the city, strategy-game style, for water and energy indicators (fictitious data) | JavaScript · SVG |
 
-### [Previsão de Vendas de Rede Farmaceutica](https://github.com/mbouhid/DS_em_Producao)
-Objetivo:
-Criar um algoritmo de previsão de vendas para 1115 lojas, e disponibilizá-lo para acesso 24/7, via smartphone. 
+## Tech
 
-Implementado via bot no Telegram. (Conclusão: 07/2022)
+**AI:** LLM · RAG · agents · LangGraph · MCP · A2A · LiteLLM · Ollama · Qdrant · Langfuse<br>
+**Data:** Python · SQL · Airflow · PostgreSQL · SQL Server · MongoDB · Power BI<br>
+**Development:** FastAPI · Flask · Next.js · React · SvelteKit · TypeScript · pytest · Playwright<br>
+**Platform:** Docker · Linux · Prometheus · Grafana · Loki · Git
 
-### [Classificação de reservas em uma rede hoteleira](https://github.com/mbouhid/iv_hackday)
-Objetivo:
-Criar de um modelo de classifcação e sugerir ações de marketing para reverter o alto número de cancelamentos de reserva de uma rede hoteleira.
+The public repositories below are mostly earlier data science study projects (2022–2023).
 
-Implementado via Kaggle. (Conclusão: 03/2023)
+<details>
+<summary><strong>Em português</strong></summary>
 
+<br>
 
-## Projetos de Insights
+Responsável Técnico na **Águas e Energia do Porto**. Construo plataformas de IA generativa
+alojadas na própria infraestrutura, pipelines de dados e aplicações web que tiram processos de
+negócio das folhas de cálculo. Mais de 20 anos em TI: de servidores Linux e consultoria SAP até
+à engenharia de dados e IA.
 
+- **IA generativa local:** gateway de modelos partilhado, pesquisa documental (RAG) com fontes
+  citadas e um assistente multiagente por área de negócio.
+- **Dados para agentes de IA:** servidores MCP só de leitura, com catálogo, políticas de acesso
+  e autorização.
+- **Plataforma de dados:** pipelines orquestrados para uma camada analítica e publicação de
+  dados abertos.
+- **Aplicações e serviços internos:** autenticação central, portal de acesso único, alarmes,
+  painéis e observabilidade.
+- **Engenharia de software assistida por IA:** desenvolvimento orientado por especificação,
+  agentes supervisionados com aprovação humana, testes automatizados e auditoria de dependências.
 
-### [Insights para Maximização de Lucro de Imobiliária](https://github.com/mbouhid/project_house_rocket)
-Objetivo:
-Responder duas questões chaves do negócio:
-- Quais são os imóveis que deveríamos comprar, dos mais de 20 mil disponíveis?
-- Uma vez o imóvel comprado, qual a melhor sazonalidade para vendê-lo, e por qual preço?
+O trabalho na empresa é interno e o código não é público. O [portfólio](https://mbouhid.github.io/?lang=pt)
+tem uma descrição curta de cada projeto e também os projetos pessoais.
 
-Implementado via navegador com Streamlit. (Conclusão: 06/2022)
-
-#
-<!-- Github Stats -->
-<div style="display: flex;justify-content: space-around;" align="center">
-	<img src="https://github-readme-stats.vercel.app/api?username=mbouhid&hide=contribs,prs&show_icons=true&hide_border=true&title_color=000" alt="github stats">
-</div>
-
-<div style="display: flex;justify-content: space-around;" align="center">
-	<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mbouhid&layout=compact&hide_border=true&title_color=000" alt="clebio languages">
-</div>
-
-<!-- Social Medias -->
-<div align="center">
-
-# 
-[![Marcio_linkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marciobouhid/)  [![Marcio_gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:marciobouhid@gmail.com) 
+</details>
